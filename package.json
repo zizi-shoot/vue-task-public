@@ -1,0 +1,17 @@
+{
+  "name": "vue-interview",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "concurrently --kill-others --names front,back --prefix-colors blue,green \"npm start -w frontend\" \"npm start -w backend\"",
+    "start:front": "npm start -w frontend",
+    "start:back": "npm start -w backend"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
